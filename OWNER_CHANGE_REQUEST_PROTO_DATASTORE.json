@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.1.0",
+  "changeRequestId": "CR-G03-P11-PROTO-DATASTORE-001",
+  "status": "OWNER_APPROVED_PARTIAL_PIN \u2014 PROTOBUF_NUMERIC_PINS_STILL_REQUIRED",
+  "requestedByGroup": "G03",
+  "packageVersion": "1.0.3",
+  "affectedPrompt": "P11 / M04 (:core:security-data) & M03 preferences",
+  "blockedRequirement": "P07 / P11 Protobuf codegen plugin & protobuf-javalite version pins remain '<OWNER_TO_PIN>'",
+  "updatedAtUtc": "2026-12-22T06:11:34Z",
+  "appliedInV103": {
+    "file": "production/gradle/libs.versions.toml",
+    "addedEntry": "androidx-datastore = { module = \"androidx.datastore:datastore\", version.ref = \"datastore\" }",
+    "reusedPinnedVersion": "datastore = \"1.2.0\" (G02 baseline)",
+    "beforeSha256": "9855f4b1ebb997da94bf0146344b8730eea21ae4c114b8d2754e1ce81e4aa48f",
+    "afterSha256": "64efdb5804f1e336926b83306aede8303bce63195348734781ac972aec2a0257",
+    "runtimeImplementation": "Real app-private androidx.datastore:datastore (1.2.0) binary Proto3 wire-format storage (ProtoPreferencesBackend + ProtoSecretStorageBackend) with canonical .proto schemas committed under src/main/proto/."
+  },
+  "stillAwaitingOwnerNumericPins": {
+    "versions": {
+      "protobuf": "<OWNER_TO_PIN>",
+      "protobufPlugin": "<OWNER_TO_PIN>"
+    },
+    "libraries": [
+      "protobuf-javalite = { module = \"com.google.protobuf:protobuf-javalite\", version.ref = \"protobuf\" }"
+    ],
+    "plugins": [
+      "protobuf = { id = \"com.google.protobuf\", version.ref = \"protobufPlugin\" }"
+    ],
+    "policyNote": "No numeric protobuf or protobufPlugin versions were invented in v1.0.3 because neither CR-G03-P11-PROTO-DATASTORE-001 nor G01/G02 authority docs supply them."
+  }
+}

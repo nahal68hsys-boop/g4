@@ -1,0 +1,94 @@
+{
+  "packageVersion": "1.0.8",
+  "baselinePackage": "Local_Voice_G03_Native_App_Shell_and_Local_Data_v1.0.7.zip",
+  "baselineSha256": "6bda09e9035d45e15579461a8dad651e3d7662ac072394350c8887360e0fe8ef",
+  "sourceRepository": "nahal68hsys-boop/g3",
+  "baselineBranch": "nahal68hsys-boop-patch-2",
+  "status": "SUBMITTED_FOR_INDEPENDENT_SOURCE_REVIEW \u2014 ANDROID_VERIFICATION_DEFERRED_BY_OWNER",
+  "deferredVerification": "ANDROID_BUILD_TEST_LINT_DEFERRED_BY_OWNER",
+  "scopeAudit": {
+    "modifiedProductionSourceFiles": 1,
+    "modifiedTestSourceFiles": 1,
+    "addedSourceFiles": 0,
+    "removedSourceFiles": 0,
+    "unchangedBaselineSourceFiles": 136,
+    "totalBaselineSourceFiles": 138,
+    "unexpectedSourceChanges": 0
+  },
+  "modifiedSource": [
+    {
+      "path": "production/feature/shell/src/main/kotlin/com/localvoice/feature/shell/state/ShellStateController.kt",
+      "reason": "Fixed continueFromKeyboard() to return KeyboardContinueResult.PersistenceFailed(errorCode, reason) from actual PersistenceErrorState with safe non-empty fallback.",
+      "v107Sha256": "b29d20c0fa1778b85f9c3dd2260bdbe7a6d6a51df3029da9bfb2371648d2a4b8",
+      "v108Sha256": "c374b67259b48658d9366f8d41ba4352fa6d55e626dc33dda0b48b5fe89b7b5e"
+    },
+    {
+      "path": "production/feature/shell/src/test/kotlin/com/localvoice/feature/shell/ShellRemediationRegressionTest.kt",
+      "reason": "Added keyboardContinuePersistenceFailureReturnsPersistenceFailedAndStaysOnKeyboard() regression test using existing ConfigurablePreferencesPort.",
+      "v107Sha256": "44359e5a413d7c2b9c73c569f543ba8ea5b77fc78f1b840a82423d6098a26f51",
+      "v108Sha256": "70b8840e5387cf96ae230ce56f4805b0a2edd3c3288c7329da6d49ff3c97c0bf"
+    }
+  ],
+  "documentationAndPackaging": [
+    {
+      "path": "README.md",
+      "reason": "Updated stale v1.0.2 BLOCKED status to current G03 v1.0.8 submission status."
+    },
+    {
+      "path": "README_START_HERE.md",
+      "reason": "Updated reviewer links to v1.0.8 reports and logs."
+    },
+    {
+      "path": "checkpoints/README.md",
+      "reason": "Added historical point-in-time disclaimer without modifying historical checkpoint files."
+    },
+    {
+      "path": "evidence/G03_V108_KEYBOARD_CONTINUE_RESULT_REPORT.md",
+      "reason": "Added focused report for the KeyboardContinueResult compile-blocker fix and regression test."
+    },
+    {
+      "path": "evidence/logs/v108_static_verification.log",
+      "reason": "Added static source audit, KeyboardContinueResult check, and strict v1.0.7 diff log."
+    },
+    {
+      "path": "G03_COMPLETION_REPORT.md",
+      "reason": "Updated to v1.0.8."
+    },
+    {
+      "path": "G03_FINAL_SELF_REVIEW_REPORT.md",
+      "reason": "Updated to v1.0.8 (selfApproved: false)."
+    },
+    {
+      "path": "G03_FINAL_SELF_REVIEW_REPORT.json",
+      "reason": "Updated to v1.0.8 (selfApproved: false)."
+    },
+    {
+      "path": "G03_FILE_CHANGE_REGISTER.md",
+      "reason": "Updated to v1.0.8 with SHA-256 diff table."
+    },
+    {
+      "path": "G03_FILE_CHANGE_REGISTER.json",
+      "reason": "Updated to v1.0.8 with SHA-256 diff records."
+    },
+    {
+      "path": "evidence/STAGE_STATUS.json",
+      "reason": "Updated to v1.0.8."
+    },
+    {
+      "path": "evidence/G03_COMMAND_EXECUTION_LEDGER.md",
+      "reason": "Updated to v1.0.8."
+    },
+    {
+      "path": "evidence/G03_COMMAND_EXECUTION_LEDGER.json",
+      "reason": "Updated to v1.0.8."
+    },
+    {
+      "path": "PACKAGE_MANIFEST.json",
+      "reason": "Regenerated manifest for all v1.0.8 package contents."
+    },
+    {
+      "path": "SHA256SUMS",
+      "reason": "Regenerated checksums for all v1.0.8 package contents."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+G03 v1.0.8 Static Source Verification & Scope Audit Log
+NOTE: Static audit is NOT equivalent to Kotlin compiler (kotlinc) or Android Gradle execution.
+Status: SUBMITTED_FOR_INDEPENDENT_SOURCE_REVIEW — ANDROID_VERIFICATION_DEFERRED_BY_OWNER
+Deferred: ANDROID_BUILD_TEST_LINT_DEFERRED_BY_OWNER
+Checks Passed: 12/12 (Failures: 0)
+Kotlin Files Checked: 52
+Declared @Test Methods: total=147 (unit=136, integration=4, androidTest=7) [NOT runtime-executed]
+Source Diff vs v1.0.7: modified=2, added=0, removed=0, unchanged=136/138
+
+Modified Source Files & SHA-256 Comparison:
+  M production/feature/shell/src/main/kotlin/com/localvoice/feature/shell/state/ShellStateController.kt
+      v1.0.7: b29d20c0fa1778b85f9c3dd2260bdbe7a6d6a51df3029da9bfb2371648d2a4b8
+      v1.0.8: c374b67259b48658d9366f8d41ba4352fa6d55e626dc33dda0b48b5fe89b7b5e
+  M production/feature/shell/src/test/kotlin/com/localvoice/feature/shell/ShellRemediationRegressionTest.kt
+      v1.0.7: 44359e5a413d7c2b9c73c569f543ba8ea5b77fc78f1b840a82423d6098a26f51
+      v1.0.8: 70b8840e5387cf96ae230ce56f4805b0a2edd3c3288c7329da6d49ff3c97c0bf
+
+KeyboardContinueResult References:
+  - production/feature/shell/src/main/kotlin/com/localvoice/feature/shell/state/ShellStateController.kt:BlockedDisabled
+  - production/feature/shell/src/main/kotlin/com/localvoice/feature/shell/state/ShellStateController.kt:BlockedDisabled
+  - production/feature/shell/src/main/kotlin/com/localvoice/feature/shell/state/ShellStateController.kt:BlockedNotSelected
+  - production/feature/shell/src/main/kotlin/com/localvoice/feature/shell/state/ShellStateController.kt:Advanced
+  - production/feature/shell/src/main/kotlin/com/localvoice/feature/shell/state/ShellStateController.kt:PersistenceFailed
+  - production/feature/shell/src/main/kotlin/com/localvoice/feature/shell/ui/LocalVoiceAppShell.kt:Advanced
+  - production/feature/shell/src/test/kotlin/com/localvoice/feature/shell/ShellRemediationRegressionTest.kt:BlockedDisabled
+  - production/feature/shell/src/test/kotlin/com/localvoice/feature/shell/ShellRemediationRegressionTest.kt:BlockedNotSelected
+  - production/feature/shell/src/test/kotlin/com/localvoice/feature/shell/ShellRemediationRegressionTest.kt:Advanced
+  - production/feature/shell/src/test/kotlin/com/localvoice/feature/shell/ShellRemediationRegressionTest.kt:PersistenceFailed
+  - production/feature/shell/src/test/kotlin/com/localvoice/feature/shell/ShellRemediationRegressionTest.kt:PersistenceFailed
+
+Check Results:
+  [PASS] v1.0.7 baseline ZIP untouched :: sha256=6bda09e9035d45e15579461a8dad651e3d7662ac072394350c8887360e0fe8ef
+  [PASS] Strict v1.0.8 source scope (1 prod + 1 test modified, 0 added, 0 removed) :: modified=2, added=0, removed=0
+  [PASS] All other v1.0.7 source files byte-for-byte unchanged :: unchanged=136/138
+  [PASS] Kotlin delimiter balance (all .kt files) :: 52 files checked
+  [PASS] Zero BlockedPersistenceFailure references in active Kotlin source :: hits=[]
+  [PASS] All KeyboardContinueResult references match authoritative sealed interface :: refs=11, invalid=[]
+  [PASS] continueFromKeyboard() returns PersistenceFailed with actual errorCode/reason + fallback
+  [PASS] v1.0.7 ACK retry logic preserved unchanged
+  [PASS] Zero stale merged API references in active Kotlin source :: hits=[]
+  [PASS] New regression test uses real ConfigurablePreferencesPort.savedStep & keyboardSetupState
+  [PASS] Declared @Test count enumerated (146 + 1 = 147) :: unit=136, integration=4, androidTest=7, total=147
+  [PASS] All historical checkpoints/ files preserved byte-for-byte :: count=6

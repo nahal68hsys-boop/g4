@@ -1,0 +1,8 @@
+{
+  "package": "Universal AI Voice & Writing Assistant — G04 predecessor handoff",
+  "sourceContainer": "g3 (5).zip",
+  "sourceContainerSha256": "36bf6a7135d044335455a847129fe8712029d645421bea397b5b25f79d304c98",
+  "authorityCarrierSha256": "01370a2a40baac7930dbf9bc72a0a3af9491e7bb6adef5b3f1338060f3e8721c",
+  "approvedG01G02ExportSha256": "6a6b693bf9c4c2f53bde77cddddd3d0c074452baec20b487da017ae8255795ba",
+  "note": "The original input container is preserved byte-for-byte under 90_HISTORICAL. Current authority artifacts are separately surfaced at active paths. Historical G01 provenance ZIPs inside the authority carrier are not promoted as current predecessors."
+}

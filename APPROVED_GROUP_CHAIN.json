@@ -1,0 +1,76 @@
+{
+  "project": "Universal AI Voice & Writing Assistant — Free Android Edition",
+  "architectureVersion": "3.1.0",
+  "promptPackageVersion": "2.2.0",
+  "masterOperatingPromptVersion": "2.0.3",
+  "fixedArchitecture": {
+    "prompts": 24,
+    "modules": 19,
+    "groups": 9,
+    "approvalOrder": [
+      "G01",
+      "G02",
+      "G03",
+      "G04",
+      "G05",
+      "G06",
+      "G07",
+      "G08",
+      "G09"
+    ]
+  },
+  "approvedGroups": [
+    {
+      "group": "G01",
+      "status": "APPROVED",
+      "package": "02_APPROVED_GROUP_PACKAGES/G01/Local_Voice_G01_Design_Foundation_v1.1.6.zip",
+      "version": "1.1.6",
+      "bytes": 685562,
+      "sha256": "df507c3058a2e7551f92c58110cf756585329391177222d9dce18ca1bd9c7da5"
+    },
+    {
+      "group": "G02",
+      "status": "APPROVED",
+      "package": "02_APPROVED_GROUP_PACKAGES/G02/Local_Voice_G02_Implementation_and_Feasibility_v1.0.2.zip",
+      "version": "1.0.2",
+      "bytes": 312588,
+      "sha256": "6aba7270ed7daa21f09682d56b1b89053dbe13d4c16e5ab25b8bcf7c8768d23a",
+      "limitations": [
+        "P09 hardware matrix: 12 checks NOT_RUN due to no physical Android 14–17 device."
+      ]
+    },
+    {
+      "group": "G03",
+      "status": "APPROVED",
+      "package": "02_APPROVED_GROUP_PACKAGES/G03/Local_Voice_G03_Native_App_Shell_and_Local_Data_v1.0.8.zip",
+      "version": "1.0.8",
+      "bytes": 388079,
+      "sha256": "5a97cbd0e75428d94e895d60777f19d56149e89c2297078ca4cf774e0cb132dc",
+      "limitations": [
+        "Android Build, Gradle Test, Compose UI Runtime Test and Android Lint deferred by Owner.",
+        "147 declared tests were not runtime-executed during final source approval."
+      ]
+    }
+  ],
+  "nextPrompt": {
+    "id": "P12",
+    "moduleIds": [
+      "M05",
+      "M12"
+    ],
+    "description": "Android Keyboard, Bengali Phonetic Input and Safe Text Insertion",
+    "source": "01_AUTHORITY/Local_Voice_24_Prompt_Quality_Assured_v2.2.0.zip",
+    "extractedConvenienceCopy": "03_NEXT_PROMPT/P12_M05_M12_Android_Keyboard_Bengali_Phonetic_Input_Safe_Text_Insertion.md",
+    "sha256": "9b533f990413931d8eb6362a130cb9dd3a22801c05e6e8f1a9e069f993b069a0"
+  },
+  "ownerDecisions": [
+    {
+      "id": "CR-G03-P11-PROTO-DATASTORE-001",
+      "status": "OWNER_APPROVED_PARTIAL_PIN — PROTOBUF_NUMERIC_PINS_STILL_REQUIRED",
+      "file": "04_G03_REVIEW_EVIDENCE/OWNER_CHANGE_REQUEST_PROTO_DATASTORE.md",
+      "restriction": "Do not invent protobuf-javalite or Protobuf Gradle plugin numeric pins."
+    }
+  ],
+  "g04ImplementationStatus": "NOT_STARTED_BY_THIS_HANDOFF",
+  "sourcePackagesModified": false
+}
